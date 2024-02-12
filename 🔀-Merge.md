@@ -9,10 +9,10 @@
 2. merge commit 메시지는 다음과 같이 작성합니다.
 
    ```
-   merge(<week_no>): <intra_id> PR <PR_no>
+   Merge pull request #<PR_no> [<week_no>] <intra_id>
 
    // e.g.
-   // merge(week01): sejinkim PR #23
+   // Merge pull request #46 [week07] sejinkim
    ```
 
 <br>
